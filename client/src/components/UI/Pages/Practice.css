@@ -1,0 +1,183 @@
+.practice-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.practice-header {
+  margin-bottom: 3rem;
+}
+
+.practice-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.practice-header p {
+  font-size: 1.1rem;
+  color: #64748b;
+}
+
+.subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 2rem;
+}
+
+.subject-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 4px solid;
+  position: relative;
+}
+
+.subject-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+.subject-card.blue {
+  border-left-color: #3b82f6;
+}
+
+.subject-card.green {
+  border-left-color: #10b981;
+}
+
+.subject-card.purple {
+  border-left-color: #8b5cf6;
+}
+
+.subject-card.orange {
+  border-left-color: #f59e0b;
+}
+
+.subject-card.red {
+  border-left-color: #ef4444;
+}
+
+.subject-card.teal {
+  border-left-color: #14b8a6;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.subject-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+  letter-spacing: 0.05em;
+}
+
+.subject-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  font-size: 2rem;
+  padding: 0.75rem;
+  background: #f1f5f9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-content {
+  margin-bottom: 1.5rem;
+}
+
+.subject-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.subject-description {
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.card-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Updated button class from continue-btn to start-practice-btn and removed locked states */
+.start-practice-btn {
+  flex: 1;
+  padding: 0.75rem 1.5rem;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.start-practice-btn:hover {
+  background: #059669;
+  transform: translateY(-1px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .practice-container {
+    padding: 1rem;
+  }
+
+  .subjects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .subject-card {
+    padding: 1.25rem;
+  }
+
+  .practice-header h1 {
+    font-size: 2rem;
+  }
+
+  .card-header {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .subject-icon {
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  .practice-container {
+    padding: 0.75rem;
+  }
+
+  .subject-card {
+    padding: 1rem;
+  }
+
+  .practice-header h1 {
+    font-size: 1.75rem;
+  }
+}
